@@ -744,7 +744,7 @@ views:
         - entity: binary_sensor.defrosting
         - entity: binary_sensor.er05_high_pressure_fault
         - entity: sensor.3_way_valve
-        - entity: sensor.compressor
+        - entity: binary_sensor.compressor
         - entity: switch.u_energy_on_off
       - type: line
         entities:
@@ -808,7 +808,7 @@ views:
         - entity: binary_sensor.er05_high_pressure_fault
         - entity: binary_sensor.high_pressure_switch
         - entity: sensor.3_way_valve
-        - entity: sensor.compressor
+        - entity: binary_sensor.compressor
         - entity: switch.u_energy_on_off
     visible:
     - user: 828d0d08968b405a8496bf6d42bd2422
